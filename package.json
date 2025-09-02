@@ -1,0 +1,26 @@
+{
+  "name": "stripe-webhook-test",
+  "version": "1.0.0",
+  "description": "Stripe webhook handler for local testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "functions-framework --target=stripeWebhook --port=8080",
+    "test": "jest",
+    "dev": "functions-framework --target=stripeWebhook --port=8080 --source=."
+  },
+  "keywords": ["stripe", "webhook", "functions"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/functions-framework": "^4.0.0",
+    "stripe": "^18.5.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "jest": "^30.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
